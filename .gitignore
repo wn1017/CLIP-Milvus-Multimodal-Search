@@ -1,0 +1,62 @@
+# =============== 项目自定义 ===============
+# 忽略test和models文件夹内的内容，但保留文件夹结构
+img_data/*
+!img_data/.gitkeep
+models/*
+!models/.gitkeep
+
+# 忽略csvdata目录下的csv文件
+csvdata/*.csv
+
+# 忽略各种临时文件和模型文件
+*.pkl
+*.bin
+*.pt
+*.onnx
+*.h5
+*.zip
+*.tar.gz
+
+# =============== Python ===============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# =============== Jupyter ===============
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# =============== IDE ===============
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# =============== Gradio / 缓存 ===============
+.gradio/
+flagged/
+
+# =============== OS ===============
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============== Git 自身 ===============
+*.orig
